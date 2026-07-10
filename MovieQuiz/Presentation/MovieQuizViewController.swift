@@ -144,7 +144,6 @@ final class MovieQuizViewController: UIViewController {
         let text: String
         let buttonText: String
     }
-    
 }
 
 
