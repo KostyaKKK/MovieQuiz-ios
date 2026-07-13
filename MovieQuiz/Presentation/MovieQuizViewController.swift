@@ -61,8 +61,6 @@ final class MovieQuizViewController: UIViewController {
             }
         let totalQuestionAsked = gamesCount * questions.count
             let averageScore = Double(totalCorrectAnswers) / Double(totalQuestionAsked) * 100
-            
-            
             let text = """
             Ваш результат: \(correctAnswers)/\(questions.count)
             Количество сыгранных квизов: \(gamesCount)
@@ -78,7 +76,6 @@ final class MovieQuizViewController: UIViewController {
             currentQuestionIndex += 1
             let nextQuestion = questions[currentQuestionIndex]
             let viewModel = convert(model: nextQuestion)
-            
             show(quiz: viewModel)
             imageView.layer.borderWidth = 0
         }
@@ -101,22 +98,18 @@ final class MovieQuizViewController: UIViewController {
             message: result.text,
             preferredStyle: .alert)
         
-        let action = UIAlertAction(title: result.buttonText, style: .default) { _ in
-
-                self.currentQuestionIndex = 0
-                self.correctAnswers = 0
-                
-                let firstQuestion = self.questions[self.currentQuestionIndex]
-                let viewModel = self.convert(model: firstQuestion)
-                self.show(quiz: viewModel)
-                self.imageView.layer.borderWidth = 0
-            }
-        
+        let action = UIAlertAction(title: result.buttonText, style: .default) { [self] _ in
+            currentQuestionIndex = 0
+            correctAnswers = 0
+            let firstQuestion = self.questions[self.currentQuestionIndex]
+            let viewModel = self.convert(model: firstQuestion)
+            show(quiz: viewModel)
+            imageView.layer.borderWidth = 0
+        }
         alert.addAction(action)
-        
-        self.present(alert, animated: true, completion: nil)
+        present(alert, animated: true, completion: nil)
         imageView.layer.borderWidth = 0
-        self.imageView.layer.borderWidth = 0
+        imageView.layer.borderWidth = 0
     }
     private func showNetworkError(message: String) {
         imageView.layer.borderWidth = 0
@@ -128,7 +121,6 @@ final class MovieQuizViewController: UIViewController {
         let question: String
         let questionNumber: String
     }
-    
     struct QuizQuestion {
         let image: String
         let text: String
