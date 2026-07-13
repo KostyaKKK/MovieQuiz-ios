@@ -5,6 +5,8 @@ final class MovieQuizViewController: UIViewController {
     @IBOutlet private var imageView: UIImageView!
     @IBOutlet private var textLabel: UILabel!
     @IBOutlet private var counterLabel: UILabel!
+    @IBOutlet private var yesButton: UIButton!
+    @IBOutlet private var noButton: UIButton!
     private var currentQuestionIndex = 0
     private var correctAnswers = 0
     private var gamesCount = 0
@@ -40,11 +42,12 @@ final class MovieQuizViewController: UIViewController {
         if isCorrect {
             correctAnswers += 1
         }
+        yesButton.isEnabled = false
+        noButton.isEnabled = false
         imageView.layer.masksToBounds = true
         imageView.layer.borderWidth = 8
         imageView.layer.borderColor = isCorrect ? UIColor.ypGreen.cgColor: UIColor.ypRed.cgColor
         imageView.layer.cornerRadius = 20
-        
         DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) {
             self.showNextQuestionResults()
         }
@@ -91,13 +94,14 @@ final class MovieQuizViewController: UIViewController {
         imageView.image = step.image
         textLabel.text = step.question
         counterLabel.text = step.questionNumber
+        yesButton.isEnabled = true
+        noButton.isEnabled = true
     }
     private func show(quiz result: QuizResultsViewModel) {
         let alert = UIAlertController(
             title: result.title,
             message: result.text,
             preferredStyle: .alert)
-        
         let action = UIAlertAction(title: result.buttonText, style: .default) { [self] _ in
             currentQuestionIndex = 0
             correctAnswers = 0
@@ -108,8 +112,6 @@ final class MovieQuizViewController: UIViewController {
         }
         alert.addAction(action)
         present(alert, animated: true, completion: nil)
-        imageView.layer.borderWidth = 0
-        imageView.layer.borderWidth = 0
     }
     private func showNetworkError(message: String) {
         imageView.layer.borderWidth = 0

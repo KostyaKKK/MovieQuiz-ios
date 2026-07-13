@@ -142,7 +142,9 @@
                     <connections>
                         <outlet property="counterLabel" destination="Twk-cV-PhO" id="adk-X1-qVO"/>
                         <outlet property="imageView" destination="ifE-fG-ZIs" id="S2k-Tq-8eu"/>
+                        <outlet property="noButton" destination="EcG-dw-NwR" id="JCe-xm-6q6"/>
                         <outlet property="textLabel" destination="1zf-bO-g8J" id="R4r-0E-VGc"/>
+                        <outlet property="yesButton" destination="Gxt-Ll-G8G" id="fbg-0W-udG"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
