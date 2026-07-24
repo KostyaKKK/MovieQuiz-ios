@@ -19,6 +19,7 @@ final class MovieQuizViewController: UIViewController, QuestionFactoryDelegate {
     private let questionsAmount: Int = 10
     private var currentQuestion: QuizQuestion?
     private let questionFactory: QuestionFactoryProtocol = QuestionFactory()
+    private var alertPresenter = AlertPresenter()
     
     // MARK: - Lifecycle
     override func viewDidLoad() {
@@ -107,27 +108,22 @@ final class MovieQuizViewController: UIViewController, QuestionFactoryDelegate {
             yesButton.isEnabled = true
             noButton.isEnabled = true
         }
-        private func show(quiz result: QuizResultsViewModel) {
-            let alert = UIAlertController(
-                title: result.title,
-                message: result.text,
-                preferredStyle: .alert)
-            let action = UIAlertAction(title: result.buttonText, style: .default) { [weak self]_ in guard let self = self else { return }
-                self.currentQuestionIndex = 0
-                self.correctAnswers = 0
-                self.questionFactory.requestNextQuestion(at: self.currentQuestionIndex)
-                        }
-            alert.addAction(action)
-            present(alert, animated: true, completion: nil)
+    private func show(quiz result: QuizResultsViewModel) {
+        let model = AlertModel(title: result.title, message: result.text, buttonText: result.buttonText) { [weak self] in
+            guard let self = self else { return }
+            self.currentQuestionIndex = 0
+            self.correctAnswers = 0
+            self.questionFactory.requestNextQuestion(at: self.currentQuestionIndex)
         }
+        
+        alertPresenter.show(in: self, model: model)
+    }
         private func showNetworkError(message: String) {
             imageView.layer.borderWidth = 0
             let viewModel = QuizResultsViewModel(title: "Что-то пошло не так(", text: message, buttonText: "Попробовать еще раз")
             show(quiz: viewModel)
         }
 }
-
-
 /*
  Mock-данные
  
