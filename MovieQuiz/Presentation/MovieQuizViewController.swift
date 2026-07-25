@@ -11,22 +11,20 @@ final class MovieQuizViewController: UIViewController, QuestionFactoryDelegate {
     //Mark Proporties
     private var currentQuestionIndex = 0
     private var correctAnswers = 0
-    private var gamesCount = 0
-    private var bestScore = 0
-    private var bestScoreData = ""
-    private var totalCorrectAnswers = 0
     
     private let questionsAmount: Int = 10
     private var currentQuestion: QuizQuestion?
     private let questionFactory: QuestionFactoryProtocol = QuestionFactory()
     private var alertPresenter = AlertPresenter()
     
+    private var statisticService: StatisticServiceProtocol = StatisticService()
+    
     // MARK: - Lifecycle
     override func viewDidLoad() {
         super.viewDidLoad()
-                questionFactory.setup(delegate: self)
+        questionFactory.setup(delegate: self)
         questionFactory.requestNextQuestion(at: currentQuestionIndex)
-            }
+    }
     
     // MARK: - QuestionFactoryDelegate
     func didReceiveNextQuestion(question: QuizQuestion?) {
@@ -66,21 +64,15 @@ final class MovieQuizViewController: UIViewController, QuestionFactoryDelegate {
         }
     private func showNextQuestionResults() {
         if currentQuestionIndex == questionsAmount - 1 {
-            gamesCount += 1
-            totalCorrectAnswers += correctAnswers
-            if correctAnswers >= bestScore {
-                bestScore = correctAnswers
-                let dateFormatter = DateFormatter()
-                dateFormatter.dateFormat = "dd.MM.yyyy HH:mm"
-                bestScoreData = dateFormatter.string(from: Date())
-            }
-            let totalQuestionAsked = gamesCount * questionsAmount
-            let averageScore = Double(totalCorrectAnswers) / Double(totalQuestionAsked) * 100
+            statisticService.store(correct: correctAnswers, total: questionsAmount)
+            let bestGame = statisticService.bestGame
+            let fotmattedData = bestGame.date.dateTimeString
+            
             let text = """
             Ваш результат: \(correctAnswers)/\(questionsAmount)
-            Количество сыгранных квизов: \(gamesCount)
-            Рекорд: \(bestScore)/\(questionsAmount) (\(bestScoreData))
-            Средняя точность:   \(String(format: "%.2f", averageScore))%
+            Количество сыгранных квизов: \(statisticService.gamesCount)
+            Рекорд: \(bestGame.correct)/\(questionsAmount) (\(fotmattedData))
+            Средняя точность:   \(String(format: "%.2f", statisticService.totalAccuracy))%
             """
             let viewModel = QuizResultsViewModel(
                 title: "Этот раунд окончен!",
