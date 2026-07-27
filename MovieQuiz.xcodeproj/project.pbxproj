@@ -28,7 +28,7 @@
 		FFECA54330111F60005DF9F7 /* QuestionFactoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFECA54230111F60005DF9F7 /* QuestionFactoryProtocol.swift */; };
 		FFECA5453012744A005DF9F7 /* QuestionFactoryDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFECA5443012744A005DF9F7 /* QuestionFactoryDelegate.swift */; };
 		FFECA54730128242005DF9F7 /* AlertModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFECA54630128242005DF9F7 /* AlertModel.swift */; };
-		FFECA549301282C7005DF9F7 /* AlertPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFECA548301282C7005DF9F7 /* AlertPresenter.swift */; };
+		FFECA549301282C7005DF9F7 /* ResultAlertPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFECA548301282C7005DF9F7 /* ResultAlertPresenter.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -55,7 +55,7 @@
 		FFECA54230111F60005DF9F7 /* QuestionFactoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionFactoryProtocol.swift; sourceTree = "<group>"; };
 		FFECA5443012744A005DF9F7 /* QuestionFactoryDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionFactoryDelegate.swift; sourceTree = "<group>"; };
 		FFECA54630128242005DF9F7 /* AlertModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertModel.swift; sourceTree = "<group>"; };
-		FFECA548301282C7005DF9F7 /* AlertPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertPresenter.swift; sourceTree = "<group>"; };
+		FFECA548301282C7005DF9F7 /* ResultAlertPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultAlertPresenter.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -93,7 +93,7 @@
 			children = (
 				AD1ABAB52831907B00B3E448 /* MovieQuizViewController.swift */,
 				AD1ABAB72831907B00B3E448 /* Main.storyboard */,
-				FFECA548301282C7005DF9F7 /* AlertPresenter.swift */,
+				FFECA548301282C7005DF9F7 /* ResultAlertPresenter.swift */,
 			);
 			path = Presentation;
 			sourceTree = "<group>";
@@ -257,7 +257,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				AD5EE5DE284D7887003966EF /* UIColor+Extensions.swift in Sources */,
-				FFECA549301282C7005DF9F7 /* AlertPresenter.swift in Sources */,
+				FFECA549301282C7005DF9F7 /* ResultAlertPresenter.swift in Sources */,
 				FFECA54730128242005DF9F7 /* AlertModel.swift in Sources */,
 				AD7AFA552836189F00399704 /* Array+Extensions.swift in Sources */,
 				FF90AE863013DF26001BE815 /* GameResult.swift in Sources */,
