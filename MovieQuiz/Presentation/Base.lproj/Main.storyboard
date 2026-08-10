@@ -26,13 +26,13 @@
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="20" translatesAutoresizingMaskIntoConstraints="NO" id="pzL-0U-EXs">
-                                <rect key="frame" x="20" y="106" width="414" height="722"/>
+                                <rect key="frame" x="20" y="106" width="335.5" height="722"/>
                                 <subviews>
-                                    <stackView opaque="NO" contentMode="scaleToFill" ambiguous="YES" translatesAutoresizingMaskIntoConstraints="NO" id="pwj-Ed-Bvl">
-                                        <rect key="frame" x="0.0" y="0.0" width="414" height="14"/>
+                                    <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="pwj-Ed-Bvl">
+                                        <rect key="frame" x="0.0" y="0.0" width="335.5" height="23.5"/>
                                         <subviews>
-                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="topRight" semanticContentAttribute="forceLeftToRight" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Вопрос:  " lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tdh-59-x6g" userLabel="Question Title Label">
-                                                <rect key="frame" x="0.0" y="0.0" width="378" height="14"/>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="topRight" semanticContentAttribute="forceLeftToRight" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Вопрос:  " lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tdh-59-x6g" userLabel="Question Title Label">
+                                                <rect key="frame" x="0.0" y="0.0" width="299.5" height="23.5"/>
                                                 <accessibility key="accessibilityConfiguration" label="Question Title Label">
                                                     <bool key="isElement" value="NO"/>
                                                 </accessibility>
@@ -40,16 +40,16 @@
                                                 <color key="textColor" name="YP White"/>
                                                 <nil key="highlightedColor"/>
                                             </label>
-                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="252" verticalHuggingPriority="251" ambiguous="YES" text="1/10" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" highlighted="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Twk-cV-PhO" userLabel="Index Label">
-                                                <rect key="frame" x="378" y="0.0" width="36" height="14"/>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="252" verticalHuggingPriority="251" text="1/10" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" highlighted="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Twk-cV-PhO" userLabel="Index Label">
+                                                <rect key="frame" x="299.5" y="0.0" width="36" height="23.5"/>
                                                 <fontDescription key="fontDescription" name="YSDisplay-Medium" family="YS Display" pointSize="20"/>
                                                 <color key="textColor" name="YP White"/>
                                                 <nil key="highlightedColor"/>
                                             </label>
                                         </subviews>
                                     </stackView>
-                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" preservesSuperviewLayoutMargins="YES" image="Preview Image" translatesAutoresizingMaskIntoConstraints="NO" id="ifE-fG-ZIs">
-                                        <rect key="frame" x="0.0" y="34" width="414" height="621"/>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" preservesSuperviewLayoutMargins="YES" image="Preview Image" translatesAutoresizingMaskIntoConstraints="NO" id="ifE-fG-ZIs">
+                                        <rect key="frame" x="0.0" y="43.5" width="335.5" height="503.5"/>
                                         <color key="backgroundColor" name="YP White"/>
                                         <rect key="contentStretch" x="1" y="0.0" width="1" height="1"/>
                                         <constraints>
@@ -61,17 +61,17 @@
                                             </userDefinedRuntimeAttribute>
                                         </userDefinedRuntimeAttributes>
                                     </imageView>
-                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" verticalCompressionResistancePriority="751" ambiguous="YES" text="Рейтинг этого фильма меньше чем 5?" textAlignment="center" lineBreakMode="wordWrap" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1zf-bO-g8J" userLabel="Question Label">
-                                        <rect key="frame" x="0.0" y="675" width="414" height="27"/>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" verticalCompressionResistancePriority="751" text="Рейтинг этого фильма меньше чем 5?" textAlignment="center" lineBreakMode="wordWrap" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1zf-bO-g8J" userLabel="Question Label">
+                                        <rect key="frame" x="0.0" y="567" width="335.5" height="75"/>
                                         <fontDescription key="fontDescription" name="YSDisplay-Bold" family="YS Display" pointSize="23"/>
                                         <color key="textColor" name="YP White"/>
                                         <nil key="highlightedColor"/>
                                     </label>
-                                    <stackView opaque="NO" contentMode="scaleToFill" ambiguous="YES" distribution="fillEqually" spacing="20" translatesAutoresizingMaskIntoConstraints="NO" id="8yo-pr-ckC">
-                                        <rect key="frame" x="0.0" y="722" width="414" height="0.0"/>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="20" translatesAutoresizingMaskIntoConstraints="NO" id="8yo-pr-ckC">
+                                        <rect key="frame" x="0.0" y="662" width="335.5" height="60"/>
                                         <subviews>
-                                            <button opaque="NO" contentMode="scaleToFill" ambiguous="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="EcG-dw-NwR">
-                                                <rect key="frame" x="0.0" y="0.0" width="197" height="0.0"/>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="EcG-dw-NwR">
+                                                <rect key="frame" x="0.0" y="0.0" width="158" height="60"/>
                                                 <constraints>
                                                     <constraint firstAttribute="height" constant="60" id="Ws6-NK-Sq1"/>
                                                     <constraint firstAttribute="width" constant="152" id="fZf-zY-8ck"/>
@@ -93,8 +93,8 @@
                                                     <action selector="noButtonClicked:" destination="BYZ-38-t0r" eventType="touchUpInside" id="oWP-1m-zD6"/>
                                                 </connections>
                                             </button>
-                                            <button opaque="NO" contentMode="scaleToFill" ambiguous="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Gxt-Ll-G8G">
-                                                <rect key="frame" x="217" y="0.0" width="197" height="0.0"/>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Gxt-Ll-G8G">
+                                                <rect key="frame" x="178" y="0.0" width="157.5" height="60"/>
                                                 <fontDescription key="fontDescription" name="YSDisplay-Medium" family="YS Display" pointSize="20"/>
                                                 <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
                                                 <state key="normal" title="Нет"/>
@@ -120,6 +120,9 @@
                                     </stackView>
                                 </subviews>
                             </stackView>
+                            <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="medium" translatesAutoresizingMaskIntoConstraints="NO" id="smo-xa-W8j">
+                                <rect key="frame" x="158" y="452" width="20" height="20"/>
+                            </activityIndicatorView>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
                         <color key="backgroundColor" name="YP Black"/>
@@ -134,12 +137,15 @@
                             <constraint firstItem="pzL-0U-EXs" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="10" id="Pr7-N8-YLm"/>
                             <constraint firstItem="pzL-0U-EXs" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="20" id="QP8-hv-hMR"/>
                             <constraint firstItem="1zf-bO-g8J" firstAttribute="trailing" secondItem="6Tk-OE-BBY" secondAttribute="trailing" constant="-20" id="Shd-UX-XJs"/>
+                            <constraint firstItem="smo-xa-W8j" firstAttribute="centerY" secondItem="6Tk-OE-BBY" secondAttribute="centerY" id="ZKo-jO-2az"/>
                             <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="ifE-fG-ZIs" secondAttribute="trailing" constant="20" id="ZxW-Pz-uvC"/>
                             <constraint firstItem="ifE-fG-ZIs" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="20" id="aSX-5b-6yp"/>
                             <constraint firstItem="pzL-0U-EXs" firstAttribute="trailing" secondItem="6Tk-OE-BBY" secondAttribute="trailing" constant="20" id="gBa-Rh-MTe"/>
+                            <constraint firstItem="smo-xa-W8j" firstAttribute="centerX" secondItem="6Tk-OE-BBY" secondAttribute="centerX" id="q4n-67-9zM"/>
                         </constraints>
                     </view>
                     <connections>
+                        <outlet property="activityIndicator" destination="smo-xa-W8j" id="qTe-mj-4QU"/>
                         <outlet property="counterLabel" destination="Twk-cV-PhO" id="adk-X1-qVO"/>
                         <outlet property="imageView" destination="ifE-fG-ZIs" id="S2k-Tq-8eu"/>
                         <outlet property="noButton" destination="EcG-dw-NwR" id="JCe-xm-6q6"/>
