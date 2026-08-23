@@ -16,6 +16,9 @@
 		AD5EE5DE284D7887003966EF /* UIColor+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD5EE5DD284D7887003966EF /* UIColor+Extensions.swift */; };
 		AD77F5742857F8810062FB14 /* Date+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD77F5732857F8810062FB14 /* Date+Extensions.swift */; };
 		AD7AFA552836189F00399704 /* Array+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD7AFA542836189F00399704 /* Array+Extensions.swift */; };
+		FF3D1BE03028C2D300770040 /* NetworkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF3D1BDF3028C2D300770040 /* NetworkClient.swift */; };
+		FF3D1BE23028C47600770040 /* MostPopularMovies.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF3D1BE13028C47600770040 /* MostPopularMovies.swift */; };
+		FF3D1BE43028C56D00770040 /* MoviesLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF3D1BE33028C56D00770040 /* MoviesLoader.swift */; };
 		FF90AE843013DE9F001BE815 /* StatisticServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF90AE833013DE9F001BE815 /* StatisticServiceProtocol.swift */; };
 		FF90AE863013DF26001BE815 /* GameResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF90AE853013DF26001BE815 /* GameResult.swift */; };
 		FF90AE883013E00A001BE815 /* StatisticService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF90AE873013E00A001BE815 /* StatisticService.swift */; };
@@ -43,6 +46,9 @@
 		AD5EE5DD284D7887003966EF /* UIColor+Extensions.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "UIColor+Extensions.swift"; sourceTree = "<group>"; };
 		AD77F5732857F8810062FB14 /* Date+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+Extensions.swift"; sourceTree = "<group>"; };
 		AD7AFA542836189F00399704 /* Array+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Array+Extensions.swift"; sourceTree = "<group>"; };
+		FF3D1BDF3028C2D300770040 /* NetworkClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkClient.swift; sourceTree = "<group>"; };
+		FF3D1BE13028C47600770040 /* MostPopularMovies.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MostPopularMovies.swift; sourceTree = "<group>"; };
+		FF3D1BE33028C56D00770040 /* MoviesLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesLoader.swift; sourceTree = "<group>"; };
 		FF90AE833013DE9F001BE815 /* StatisticServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticServiceProtocol.swift; sourceTree = "<group>"; };
 		FF90AE853013DF26001BE815 /* GameResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameResult.swift; sourceTree = "<group>"; };
 		FF90AE873013E00A001BE815 /* StatisticService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticService.swift; sourceTree = "<group>"; };
@@ -77,6 +83,7 @@
 				FFECA54030111060005DF9F7 /* QuizQuestion.swift */,
 				FFECA54630128242005DF9F7 /* AlertModel.swift */,
 				FF90AE853013DF26001BE815 /* GameResult.swift */,
+				FF3D1BE13028C47600770040 /* MostPopularMovies.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -175,6 +182,8 @@
 				FFECA5443012744A005DF9F7 /* QuestionFactoryDelegate.swift */,
 				FF90AE833013DE9F001BE815 /* StatisticServiceProtocol.swift */,
 				FF90AE873013E00A001BE815 /* StatisticService.swift */,
+				FF3D1BDF3028C2D300770040 /* NetworkClient.swift */,
+				FF3D1BE33028C56D00770040 /* MoviesLoader.swift */,
 			);
 			path = Service;
 			sourceTree = "<group>";
@@ -257,10 +266,13 @@
 			buildActionMask = 2147483647;
 			files = (
 				AD5EE5DE284D7887003966EF /* UIColor+Extensions.swift in Sources */,
+				FF3D1BE23028C47600770040 /* MostPopularMovies.swift in Sources */,
 				FFECA549301282C7005DF9F7 /* ResultAlertPresenter.swift in Sources */,
 				FFECA54730128242005DF9F7 /* AlertModel.swift in Sources */,
 				AD7AFA552836189F00399704 /* Array+Extensions.swift in Sources */,
 				FF90AE863013DF26001BE815 /* GameResult.swift in Sources */,
+				FF3D1BE03028C2D300770040 /* NetworkClient.swift in Sources */,
+				FF3D1BE43028C56D00770040 /* MoviesLoader.swift in Sources */,
 				FFECA54330111F60005DF9F7 /* QuestionFactoryProtocol.swift in Sources */,
 				FFECA5453012744A005DF9F7 /* QuestionFactoryDelegate.swift in Sources */,
 				AD1ABAB62831907B00B3E448 /* MovieQuizViewController.swift in Sources */,

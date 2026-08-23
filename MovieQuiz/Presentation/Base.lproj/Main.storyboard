@@ -120,6 +120,9 @@
                                     </stackView>
                                 </subviews>
                             </stackView>
+                            <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="medium" translatesAutoresizingMaskIntoConstraints="NO" id="smo-xa-W8j">
+                                <rect key="frame" x="158" y="452" width="20" height="20"/>
+                            </activityIndicatorView>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
                         <color key="backgroundColor" name="YP Black"/>
@@ -134,12 +137,15 @@
                             <constraint firstItem="pzL-0U-EXs" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="10" id="Pr7-N8-YLm"/>
                             <constraint firstItem="pzL-0U-EXs" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="20" id="QP8-hv-hMR"/>
                             <constraint firstItem="1zf-bO-g8J" firstAttribute="trailing" secondItem="6Tk-OE-BBY" secondAttribute="trailing" constant="-20" id="Shd-UX-XJs"/>
+                            <constraint firstItem="smo-xa-W8j" firstAttribute="centerY" secondItem="6Tk-OE-BBY" secondAttribute="centerY" id="ZKo-jO-2az"/>
                             <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="ifE-fG-ZIs" secondAttribute="trailing" constant="20" id="ZxW-Pz-uvC"/>
                             <constraint firstItem="ifE-fG-ZIs" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="20" id="aSX-5b-6yp"/>
                             <constraint firstItem="pzL-0U-EXs" firstAttribute="trailing" secondItem="6Tk-OE-BBY" secondAttribute="trailing" constant="20" id="gBa-Rh-MTe"/>
+                            <constraint firstItem="smo-xa-W8j" firstAttribute="centerX" secondItem="6Tk-OE-BBY" secondAttribute="centerX" id="q4n-67-9zM"/>
                         </constraints>
                     </view>
                     <connections>
+                        <outlet property="activityIndicator" destination="smo-xa-W8j" id="qTe-mj-4QU"/>
                         <outlet property="counterLabel" destination="Twk-cV-PhO" id="adk-X1-qVO"/>
                         <outlet property="imageView" destination="ifE-fG-ZIs" id="S2k-Tq-8eu"/>
                         <outlet property="noButton" destination="EcG-dw-NwR" id="JCe-xm-6q6"/>

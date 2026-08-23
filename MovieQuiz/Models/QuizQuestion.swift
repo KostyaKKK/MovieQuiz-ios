@@ -7,7 +7,7 @@
 
 import Foundation
 struct QuizQuestion {
-    let imageName: String
+    let image: Data
     let text: String
     let correctAnswer: Bool
 }

@@ -7,6 +7,6 @@
 
 import Foundation
 protocol QuestionFactoryProtocol {
-    func requestNextQuestion(at index: Int)
-    func setup(delegate: QuestionFactoryDelegate)
-}
+    func requestNextQuestion()
+    func loadData()
+    }
