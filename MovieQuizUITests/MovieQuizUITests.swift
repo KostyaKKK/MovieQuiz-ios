@@ -30,6 +30,21 @@ final class MovieQuizUITests: XCTestCase {
         let firstPoster = app.images["Poster"]
         let firstPosterData =  firstPoster.screenshot().pngRepresentation
         
+        app.buttons["Yes"].tap()
+        
+        sleep(3)
+        let secondPoster = app.images["Poster"]
+        let secondPosterData = secondPoster.screenshot().pngRepresentation
+        let indexLabel = app.staticTexts["index"]
+        
+        XCTAssertNotEqual(firstPosterData, secondPosterData)
+        XCTAssertEqual(indexLabel.label, "2/10")
+    }
+    func testNoButton() {
+        sleep(3)
+        let firstPoster = app.images["Poster"]
+        let firstPosterData =  firstPoster.screenshot().pngRepresentation
+        
         app.buttons["No"].tap()
         
         sleep(3)
@@ -43,13 +58,15 @@ final class MovieQuizUITests: XCTestCase {
     func testGameFinish() {
         sleep(3)
         for _ in 1...10 {
-            app.buttons["No"].tap()
+            let noButton = app.buttons["No"]
+            XCTAssertTrue(noButton.waitForExistence(timeout: 5))
+            noButton.tap()
             sleep (3)
         }
-        let alert = app.alerts["Game results"]
-        XCTAssertTrue(alert.exists)
+        let alert = app.alerts["Этот раунд окончен!"]
+        XCTAssertTrue(alert.waitForExistence(timeout: 5))
         XCTAssertTrue(alert.label == "Этот раунд окончен!")
-        XCTAssertTrue(alert.buttons.firstMatch.label == "Сыграть еще раз")
+        XCTAssertEqual(alert.buttons.firstMatch.label, "Сыграть ещё раз")
     }
     func testAlertDismiss() {
         sleep(3)
@@ -57,7 +74,7 @@ final class MovieQuizUITests: XCTestCase {
             app.buttons["No"].tap()
             sleep (3)
         }
-        let alert = app.alerts["Game results"]
+        let alert = app.alerts["Этот раунд окончен!"]
         alert.buttons.firstMatch.tap()
         sleep(3)
         let indexLabel = app.staticTexts["index"]
